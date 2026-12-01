@@ -1,54 +1,332 @@
-<h1 align="center">Welcome to My Coding World 🚀</h1>
-<img width="100%" height="450" src="https://wallpaperaccess.com/full/2825953.gif" alt="Cover Photo">
 
-<h1 align="center">Hello 👋, I'm Aisha Nawaz</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aishanawaz6&label=Profile%20views&color=0e75b6&style=flat" alt="aishanawaz6" /> </p>
-
-## GitHub Stats 📊 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aishanawaz6&theme=dracula&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats">  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishanawaz6&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aishanawaz6&theme=dracula&hide_border=false" alt="GitHub Streak">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080612,40:211044,75:542D91,100:12091F&text=AISHA%20NAWAZ&fontColor=F0E8FF&fontSize=58&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%E2%80%A2%20PYTHON%20%E2%80%A2%20AI%2FML&descSize=17&descAlignY=61&descColor=D0B7FF" width="100%" alt="Aisha Nawaz — Backend Engineering, Python and AI/ML"/>
+
+<br/>
+
+<a href="https://aishanawaz.framer.ai">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore_my_work-9D7BFF?style=for-the-badge&labelColor=15111F" />
+</a>
+<a href="https://www.linkedin.com/in/aisha-n-83bb35a2/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-15111F?style=for-the-badge&logo=linkedin&logoColor=C4A7FF" />
+</a>
+<a href="mailto:aishanawaz6609@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Let's_talk-15111F?style=for-the-badge&logo=gmail&logoColor=C4A7FF" />
+</a>
+
+<br/><br/>
+
+<code>JAVA&nbsp; / &nbsp;SPRING&nbsp; / &nbsp;KAFKA&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;ML</code>
+
 </div>
 
-## GitHub Trophies 🏆
-<p align='center'>
-  <img src='https://github-profile-trophy.vercel.app/?username=aishanawaz6&theme=dracula&no-frame=false&no-bg=false&margin-w=4'>
-</p>
+---
 
+<div align="center">
 
-## Languages and Tools 🛠️
-<p align="center"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### Building software. Understanding systems. Solving problems.
 
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat&logo=latex&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white)  ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens)  ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)  ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white)  ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)
+</div>
 
+I'm a **Software Engineer with 2+ years of professional experience in fintech**, primarily focused on backend development, processing workflows, integrations, and service-level problem solving.
 
+My professional experience includes working with **Java, Spring Boot, Spring Batch, Kafka, databases, and APIs**, contributing to backend systems in a real-world financial technology environment.
 
-## Top Contributed Repo 🌟 
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=aishanawaz6&limit=5&theme=dracula&combine_all_yearly_contributions=true" alt="Top Contributors">
-</p>
+Beyond my professional stack, I have project experience in Python, machine learning, NLP, and full-stack development. I'm particularly interested in backend engineering and expanding further into Python and AI/ML-focused development.
 
+<br/>
 
-## Journey So Far 📚
-I'm a computer science enthusiast on an ever-evolving learning journey. Whether it's Python, C++, MERN Stack, or Machine Learning, I've delved into diverse projects, sculpting a versatile skill set. Beyond coding, I bring a mix of technical finesse and essential soft skills like time management, leadership, and attention to detail. 
+<div align="center">
 
-## Internship Chronicles 💼
-In an 8-week Data Science internship at GlowingSoft Technologies, I stepped into the real-world coding scene. It not only leveled up my tech skills but also gave me a sneak peek into the complexities of the industry.
+<img src="https://img.shields.io/badge/EXPERIENCE-2%2B_YEARS-BAA0FF?style=flat-square&labelColor=171221" />
+<img src="https://img.shields.io/badge/DOMAIN-FINTECH-BAA0FF?style=flat-square&labelColor=171221" />
+<img src="https://img.shields.io/badge/EDUCATION-BSCS_FAST--NUCES-BAA0FF?style=flat-square&labelColor=171221" />
+<img src="https://img.shields.io/badge/RECOGNITION-OUTSTANDING_PERFORMANCE-BAA0FF?style=flat-square&labelColor=171221" />
 
-## Commitment to Impact 
+</div>
 
-Having completed my BSCS at FAST-NUCES, I'm dedicated to using my skills to make a real impact. It's not just about being skilled; it's about creating meaningful change.  
+---
 
-## Turning Ideas into Code 🚀
+## `01` / ENGINEERING FOCUS
 
-This space is more than just lines of code; it's about crafting solutions that echo in the world. Join me in this exciting journey of turning challenges into opportunities, ideas into reality, and dreams into a legacy.
+<sub>My experience, interests, and the technical areas I work across.</sub>
 
-## Let's Connect! 🤝
+```mermaid
+flowchart TD
+    A["SOFTWARE ENGINEERING"] --> B["Backend Engineering"]
+    A --> C["Python Development"]
+    A --> D["AI / Machine Learning"]
+    A --> E["Full-Stack Development"]
 
-Calling all Computer Science enthusiasts, industry pros, and potential collaborators! Let's chat, share ideas, collaborate, and amplify our impact. Feel free to shoot me an [email](mailto:aishanawaz6609@gmail.com).
+    B --> B1["Java · Spring"]
+    B --> B2["Batch · Kafka · APIs"]
 
-Happy coding! 🌟
+    C --> C1["Automation"]
+    C --> C2["Data Processing"]
 
+    D --> D1["ML · NLP"]
+    D --> D2["Classification · Analysis"]
 
+    E --> E1["React · Flask"]
+    E --> E2["Databases · Integrations"]
 
+    classDef main fill:#211438,stroke:#A78BFA,color:#F3E8FF
+    class A main
+```
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,python&theme=dark" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,flask,nodejs,react&theme=dark" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,git,github,postman&theme=dark" />
+
+</div>
+
+<details>
+<summary><b>Full technology toolkit</b></summary>
+
+<br/>
+
+| Area | Technologies |
+|---|---|
+| Languages | Java, Python, C++, JavaScript |
+| Backend | Spring Boot, Spring Batch, Flask, Node.js, Express |
+| Messaging | Apache Kafka |
+| Databases | MySQL, SQL Server, MongoDB, Redis |
+| Machine Learning | TensorFlow, Keras, PyTorch, Scikit-learn |
+| Data & Analytics | Pandas, NumPy, SciPy, Matplotlib, Seaborn, Power BI |
+| Web | React, Redux, HTML, CSS, REST APIs |
+| Tools | Git, GitHub, Postman, Linux, Selenium |
+| Other | JWT, OpenCV |
+
+</details>
+
+---
+
+## `02` / PROFESSIONAL EXPERIENCE
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/INDUSTRY-ENGINEERING-9D7BFF?style=flat-square&labelColor=171221" />
+
+</div>
+
+### Software Engineer · i2c Inc.
+
+<sub>Financial Technology · 2024–2026</sub>
+
+Backend engineering experience in fintech, working on services, processing workflows, integrations, and system-level technical issues.
+
+**Areas of contribution**
+
+- Backend development using Java and Spring Boot
+- Batch processing and workflow development using Spring Batch
+- Kafka-based processing and integrations
+- Direct-deposit processing re-architecture involving Kafka
+- Reporting, notification, and API-related backend contributions
+- Debugging, testing, technical investigation, and system analysis
+
+<details>
+<summary><b>Engineering environment</b></summary>
+
+`Java` `Spring Boot` `Spring Batch` `Kafka` `SQL` `REST APIs` `Backend Systems`
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/RECOGNITION-Outstanding_Performance_Award_2026-C4A7FF?style=for-the-badge&labelColor=171221" />
+
+</div>
+
+---
+
+### Data Science Intern · GlowingSoft Technologies
+
+<sub>Summer 2023 · 8-week internship</sub>
+
+Industry internship experience involving data science, analytical workflows, and practical technical learning.
+
+---
+
+## `03` / SELECTED PROJECTS
+
+<sub>PROJECT EXPERIENCE ACROSS BACKEND, FULL-STACK, DATA & ML</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT_01-FULL--STACK%20%7C%20NLP-A78BFA?style=flat-square&labelColor=171221"/>
+
+### Khidmat
+
+**Flood Relief Management System**
+
+A full-stack application developed to support flood-relief coordination and community assistance.
+
+**Highlights**
+
+- React + Flask application
+- MongoDB database
+- NLP chatbot using Keras
+- Stripe payment integration
+- Email functionality using Nodemailer
+- Team project — 3 members
+
+`REACT` `FLASK` `MONGODB` `KERAS` `NLP`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT_02-MACHINE%20LEARNING-C4A7FF?style=flat-square&labelColor=171221"/>
+
+### Breast Cancer Classification
+
+**Machine Learning · Data Analysis**
+
+Machine learning project focused on classification using data analysis and model development.
+
+**Highlights**
+
+- Data preprocessing
+- Exploratory analysis
+- Feature analysis
+- Model training and evaluation
+- Classification
+
+`PYTHON` `PANDAS` `SCIKIT--LEARN` `ML`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<sub>More projects, experiments, and code → explore the repositories below.</sub>
+
+<br/>
+
+<a href="https://github.com/aishanawaz6?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-9D7BFF?style=for-the-badge&labelColor=171221" />
+</a>
+
+</div>
+
+---
+
+## `04` / COMPUTER SCIENCE FOUNDATION
+
+<sub>EDUCATION · TEACHING · FUNDAMENTALS</sub>
+
+### BS Computer Science — FAST-NUCES
+
+<sub>2024</sub>
+
+A strong CS foundation complemented by practical project work and teaching experience.
+
+| Teaching Experience | Semester |
+|---|---|
+| Teaching Assistant — Database Systems | Spring 2023 |
+| Teaching Assistant — Theory of Automata | Fall 2023 |
+
+Supported students in foundational computer science subjects, including database concepts, formal languages, and automata theory.
+
+---
+
+## `05` / WHAT I CAN HELP WITH
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### ⚙️ Backend Development
+
+APIs, backend functionality, Java/Spring services, processing workflows, integrations, and database-driven applications.
+
+</td>
+<td align="center" width="50%">
+
+### 🐍 Python Development
+
+Python scripts, automation, data processing, utility tools, and application development.
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### ◈ Full-Stack Applications
+
+Web applications involving frontend, backend, databases, integrations, and functional workflows.
+
+</td>
+<td align="center" width="50%">
+
+### ⌘ Data & ML Projects
+
+Data analysis, classification projects, ML experiments, and intelligent features within applications.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<sub>Open to software engineering opportunities, freelance projects, and collaborations with clear requirements and meaningful technical problems.</sub>
+
+---
+
+## `06` / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=aishanawaz6&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=D1D5DB&rank_icon=github" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishanawaz6&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=D1D5DB" />
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=aishanawaz6&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=D1D5DB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:080612,50:29164E,100:10091F&text=Let's%20build%20something%20meaningful.&fontColor=EDE4FF&fontSize=26&fontAlignY=65" width="100%" />
+
+### Interested in working together?
+
+Whether it's a backend engineering opportunity, Python project, or software that needs to solve a real problem — I'd be happy to connect.
+
+<br/>
+
+<a href="mailto:aishanawaz6609@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-9D7BFF?style=for-the-badge&labelColor=171221" />
+</a>
+
+<br/><br/>
+
+<a href="https://aishanawaz.framer.ai">Portfolio</a> &nbsp; ✦ &nbsp;
+<a href="https://www.linkedin.com/in/aisha-n-83bb35a2/">LinkedIn</a> &nbsp; ✦ &nbsp;
+<a href="mailto:aishanawaz6609@gmail.com">Email</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=aishanawaz6&style=flat-square&color=8B5CF6&label=PROFILE+VISITS" />
+
+<sub>Thanks for stopping by.</sub>
+
+</div>

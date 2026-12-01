@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080612,40:211044,75:542D91,100:12091F&text=AISHA%20NAWAZ&fontColor=F0E8FF&fontSize=58&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%E2%80%A2%20PYTHON%20%E2%80%A2%20AI%2FML&descSize=17&descAlignY=61&descColor=D0B7FF" width="100%" alt="Aisha Nawaz — Backend Engineering, Python and AI/ML"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:080612,40:211044,75:542D91,100:12091F&text=AISHA%20NAWAZ&fontColor=F0E8FF&fontSize=58&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%E2%80%A2%20JAVA%20%E2%80%A2%20PYTHON&descSize=17&descAlignY=61&descColor=D0B7FF" width="100%" alt="Aisha Nawaz — Backend Software Engineer"/>
 
 <br/>
 
@@ -12,12 +12,12 @@
 <img src="https://img.shields.io/badge/LINKEDIN-Connect-15111F?style=for-the-badge&logo=linkedin&logoColor=C4A7FF" />
 </a>
 <a href="mailto:aishanawaz6609@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Let's_talk-15111F?style=for-the-badge&logo=gmail&logoColor=C4A7FF" />
+<img src="https://img.shields.io/badge/EMAIL-Get_in_touch-15111F?style=for-the-badge&logo=gmail&logoColor=C4A7FF" />
 </a>
 
 <br/><br/>
 
-<code>JAVA&nbsp; / &nbsp;SPRING&nbsp; / &nbsp;KAFKA&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;ML</code>
+<code>JAVA&nbsp; / &nbsp;SPRING&nbsp; / &nbsp;KAFKA&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;BACKEND</code>
 
 </div>
 
@@ -25,15 +25,17 @@
 
 <div align="center">
 
-### Building software. Understanding systems. Solving problems.
+### Building backend systems. Solving problems. Learning beyond the stack.
 
 </div>
 
-I'm a **Software Engineer with 2+ years of professional experience in fintech**, primarily focused on backend development, processing workflows, integrations, and service-level problem solving.
+Software Engineer with **2+ years of professional experience in fintech**, primarily working across backend services, processing workflows, APIs, integrations, and system-level problem solving.
 
-My professional experience includes working with **Java, Spring Boot, Spring Batch, Kafka, databases, and APIs**, contributing to backend systems in a real-world financial technology environment.
+My professional experience is rooted in **Java, Spring Boot, Spring Batch, Kafka, and database-driven systems**. I've worked on backend functionality in a real-world financial technology environment, including processing workflows and a transactions processing re-architecture involving Kafka.
 
-Beyond my professional stack, I have project experience in Python, machine learning, NLP, and full-stack development. I'm particularly interested in backend engineering and expanding further into Python and AI/ML-focused development.
+Alongside my professional experience, I have a broader technical background in **Python, machine learning, NLP, and full-stack development** through internships and projects.
+
+I'm particularly interested in backend engineering, Python development, and solving technically challenging problems by understanding how systems work—not just how to make them work.
 
 <br/>
 
@@ -42,7 +44,6 @@ Beyond my professional stack, I have project experience in Python, machine learn
 <img src="https://img.shields.io/badge/EXPERIENCE-2%2B_YEARS-BAA0FF?style=flat-square&labelColor=171221" />
 <img src="https://img.shields.io/badge/DOMAIN-FINTECH-BAA0FF?style=flat-square&labelColor=171221" />
 <img src="https://img.shields.io/badge/EDUCATION-BSCS_FAST--NUCES-BAA0FF?style=flat-square&labelColor=171221" />
-<img src="https://img.shields.io/badge/RECOGNITION-OUTSTANDING_PERFORMANCE-BAA0FF?style=flat-square&labelColor=171221" />
 
 </div>
 
@@ -50,23 +51,23 @@ Beyond my professional stack, I have project experience in Python, machine learn
 
 ## `01` / ENGINEERING FOCUS
 
-<sub>My experience, interests, and the technical areas I work across.</sub>
+<sub>Backend engineering is my professional foundation. Python, data, and application development extend my technical range.</sub>
 
 ```mermaid
 flowchart TD
     A["SOFTWARE ENGINEERING"] --> B["Backend Engineering"]
-    A --> C["Python Development"]
-    A --> D["AI / Machine Learning"]
-    A --> E["Full-Stack Development"]
+    A --> C["Python & Data"]
+    A --> D["AI / ML"]
+    A --> E["Application Development"]
 
-    B --> B1["Java · Spring"]
+    B --> B1["Java · Spring Boot"]
     B --> B2["Batch · Kafka · APIs"]
 
-    C --> C1["Automation"]
-    C --> C2["Data Processing"]
+    C --> C1["Data Processing"]
+    C --> C2["Automation · Analysis"]
 
-    D --> D1["ML · NLP"]
-    D --> D2["Classification · Analysis"]
+    D --> D1["Machine Learning"]
+    D --> D2["NLP · Model Evaluation"]
 
     E --> E1["React · Flask"]
     E --> E2["Databases · Integrations"]
@@ -96,15 +97,15 @@ flowchart TD
 
 | Area | Technologies |
 |---|---|
-| Languages | Java, Python, C++, JavaScript |
+| Languages | Java, Python, C++, JavaScript, C, SQL |
 | Backend | Spring Boot, Spring Batch, Flask, Node.js, Express |
-| Messaging | Apache Kafka |
-| Databases | MySQL, SQL Server, MongoDB, Redis |
+| Messaging & Caching | Apache Kafka, Redis |
+| Databases | SQL, MySQL, SQL Server, MongoDB |
 | Machine Learning | TensorFlow, Keras, PyTorch, Scikit-learn |
-| Data & Analytics | Pandas, NumPy, SciPy, Matplotlib, Seaborn, Power BI |
+| Data & Analytics | Pandas, NumPy, SciPy, Matplotlib, Seaborn, Power BI, PySpark |
 | Web | React, Redux, HTML, CSS, REST APIs |
-| Tools | Git, GitHub, Postman, Linux, Selenium |
-| Other | JWT, OpenCV |
+| Tools | Git, GitHub, Postman, Docker, Termius, Linux, Selenium |
+| Other | JWT, OpenCV, Arduino |
 
 </details>
 
@@ -112,41 +113,31 @@ flowchart TD
 
 ## `02` / PROFESSIONAL EXPERIENCE
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/INDUSTRY-ENGINEERING-9D7BFF?style=flat-square&labelColor=171221" />
-
-</div>
+<sub>PRODUCTION ENGINEERING · FINANCIAL TECHNOLOGY</sub>
 
 ### Software Engineer · i2c Inc.
 
-<sub>Financial Technology · 2024–2026</sub>
+<sub>July 2024 – November 2026</sub>
 
-Backend engineering experience in fintech, working on services, processing workflows, integrations, and system-level technical issues.
+Worked in a fintech engineering environment, contributing to backend functionality, processing systems, integrations, and technical investigation across existing services and workflows.
 
-**Areas of contribution**
+**Engineering contributions**
 
-- Backend development using Java and Spring Boot
-- Batch processing and workflow development using Spring Batch
-- Kafka-based processing and integrations
-- Direct-deposit processing re-architecture involving Kafka
-- Reporting, notification, and API-related backend contributions
-- Debugging, testing, technical investigation, and system analysis
+- Developed and maintained backend functionality using Java and Spring technologies.
+- Worked with Spring Boot services and Spring Batch processing workflows.
+- Contributed to a direct-deposit processing re-architecture involving Kafka.
+- Worked across APIs, messaging systems, and database-driven application flows.
+- Investigated backend issues through debugging, system analysis, and technical troubleshooting.
+- Contributed to reporting, notification, and other backend-related functionality.
 
 <details>
-<summary><b>Engineering environment</b></summary>
-
-`Java` `Spring Boot` `Spring Batch` `Kafka` `SQL` `REST APIs` `Backend Systems`
-
-</details>
+<summary><b>Technical environment</b></summary>
 
 <br/>
 
-<div align="center">
+`Java` `Spring Boot` `Spring Batch` `Kafka` `Redis` `SQL` `REST APIs`
 
-<img src="https://img.shields.io/badge/RECOGNITION-Outstanding_Performance_Award_2026-C4A7FF?style=for-the-badge&labelColor=171221" />
-
-</div>
+</details>
 
 ---
 
@@ -154,13 +145,20 @@ Backend engineering experience in fintech, working on services, processing workf
 
 <sub>Summer 2023 · 8-week internship</sub>
 
-Industry internship experience involving data science, analytical workflows, and practical technical learning.
+Worked on data science projects involving data preparation, analytical workflows, machine learning, and practical experimentation.
+
+**Project experience included**
+
+- Data analysis and preprocessing
+- Machine learning experimentation
+- Model evaluation
+- Python-based analytical work
 
 ---
 
 ## `03` / SELECTED PROJECTS
 
-<sub>PROJECT EXPERIENCE ACROSS BACKEND, FULL-STACK, DATA & ML</sub>
+<sub>PROJECTS DEMONSTRATING SOFTWARE DEVELOPMENT, DATA PROCESSING & APPLIED ML</sub>
 
 <table>
 <tr>
@@ -172,39 +170,81 @@ Industry internship experience involving data science, analytical workflows, and
 
 **Flood Relief Management System**
 
-A full-stack application developed to support flood-relief coordination and community assistance.
+A full-stack platform developed to support flood relief efforts through data management, application functionality, and digital coordination.
 
 **Highlights**
 
-- React + Flask application
-- MongoDB database
-- NLP chatbot using Keras
+- Full-stack application developed with a three-person team
+- React-based frontend and Flask backend
+- MongoDB integration
+- NLP chatbot built with Keras
 - Stripe payment integration
 - Email functionality using Nodemailer
-- Team project — 3 members
 
-`REACT` `FLASK` `MONGODB` `KERAS` `NLP`
+`REACT` `FLASK` `MONGODB` `PYTHON` `NLP`
 
 </td>
 <td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/PROJECT_02-MACHINE%20LEARNING-C4A7FF?style=flat-square&labelColor=171221"/>
 
-### Breast Cancer Classification
+### Customer Churn Prediction
 
-**Machine Learning · Data Analysis**
+**Machine Learning · Model Evaluation**
 
-Machine learning project focused on classification using data analysis and model development.
+A machine-learning project focused on predicting customer churn through data analysis, model training, and performance comparison.
+
+**Highlights**
+
+- Processed and analyzed customer data
+- Compared four machine-learning approaches
+- Evaluated classification performance
+- XGBoost achieved 0.80 accuracy and 0.84 AUC
+
+`PYTHON` `XGBOOST` `PANDAS` `ML`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT_03-NLP%20%7C%20RECOMMENDATION-A78BFA?style=flat-square&labelColor=171221"/>
+
+### Restaurant Recommendation Chatbot
+
+**NLP · Recommendation System**
+
+A conversational recommendation tool that processes restaurant data and generates personalized suggestions.
 
 **Highlights**
 
 - Data preprocessing
-- Exploratory analysis
-- Feature analysis
-- Model training and evaluation
-- Classification
+- Feature extraction
+- NLP-based processing
+- Personalized restaurant recommendations
 
-`PYTHON` `PANDAS` `SCIKIT--LEARN` `ML`
+`PYTHON` `NLP` `DATA PROCESSING`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/PROJECT_04-SOFTWARE%20DEVELOPMENT-C4A7FF?style=flat-square&labelColor=171221"/>
+
+### Budget Control System
+
+**Application Development · Database Design**
+
+A budgeting application developed from project scoping and system modeling through frontend development and database implementation.
+
+**Highlights**
+
+- Application functionality
+- Database integration
+- System modeling and project scoping
+- Frontend development
+
+`REACT` `SQL` `UML`
 
 </td>
 </tr>
@@ -212,38 +252,19 @@ Machine learning project focused on classification using data analysis and model
 
 <div align="center">
 
-<sub>More projects, experiments, and code → explore the repositories below.</sub>
+<sub>More projects across backend concepts, full-stack development, NLP, machine learning, data analysis, and automation.</sub>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/aishanawaz6?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-9D7BFF?style=for-the-badge&labelColor=171221" />
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-9D7BFF?style=for-the-badge&labelColor=171221" />
 </a>
 
 </div>
 
 ---
 
-## `04` / COMPUTER SCIENCE FOUNDATION
-
-<sub>EDUCATION · TEACHING · FUNDAMENTALS</sub>
-
-### BS Computer Science — FAST-NUCES
-
-<sub>2024</sub>
-
-A strong CS foundation complemented by practical project work and teaching experience.
-
-| Teaching Experience | Semester |
-|---|---|
-| Teaching Assistant — Database Systems | Spring 2023 |
-| Teaching Assistant — Theory of Automata | Fall 2023 |
-
-Supported students in foundational computer science subjects, including database concepts, formal languages, and automata theory.
-
----
-
-## `05` / WHAT I CAN HELP WITH
+## `04` / ENGINEERING STRENGTHS
 
 <div align="center">
 
@@ -251,32 +272,32 @@ Supported students in foundational computer science subjects, including database
 <tr>
 <td align="center" width="50%">
 
-### ⚙️ Backend Development
+### ⚙️ Backend Engineering
 
-APIs, backend functionality, Java/Spring services, processing workflows, integrations, and database-driven applications.
+Building backend functionality, working with service logic, APIs, processing workflows, and integrations.
 
 </td>
 <td align="center" width="50%">
 
-### 🐍 Python Development
+### 🔍 Problem Investigation
 
-Python scripts, automation, data processing, utility tools, and application development.
+Debugging, tracing issues, understanding existing systems, and investigating problems beyond their surface symptoms.
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-### ◈ Full-Stack Applications
+### 🐍 Python & Data
 
-Web applications involving frontend, backend, databases, integrations, and functional workflows.
+Python development, data processing, analytical workflows, automation, and practical experimentation.
 
 </td>
 <td align="center" width="50%">
 
-### ⌘ Data & ML Projects
+### ◈ Adaptability & Learning
 
-Data analysis, classification projects, ML experiments, and intelligent features within applications.
+Working across unfamiliar technologies, researching independently, and learning what a problem requires.
 
 </td>
 </tr>
@@ -284,7 +305,24 @@ Data analysis, classification projects, ML experiments, and intelligent features
 
 </div>
 
-<sub>Open to software engineering opportunities, freelance projects, and collaborations with clear requirements and meaningful technical problems.</sub>
+---
+
+## `05` / COMPUTER SCIENCE FOUNDATION
+
+<sub>EDUCATION · TEACHING · FUNDAMENTALS</sub>
+
+### BS Computer Science — FAST-NUCES
+
+<sub>2024</sub>
+
+A computer science foundation complemented by professional engineering experience, technical projects, and teaching experience.
+
+| Teaching Experience | Semester |
+|---|---|
+| Teaching Assistant — Database Systems | Spring 2023 |
+| Teaching Assistant — Theory of Automata | Fall 2023 |
+
+Supported students in foundational CS concepts, including database systems, formal languages, and automata theory.
 
 ---
 
@@ -307,9 +345,9 @@ Data analysis, classification projects, ML experiments, and intelligent features
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:080612,50:29164E,100:10091F&text=Let's%20build%20something%20meaningful.&fontColor=EDE4FF&fontSize=26&fontAlignY=65" width="100%" />
 
-### Interested in working together?
+### Let's connect.
 
-Whether it's a backend engineering opportunity, Python project, or software that needs to solve a real problem — I'd be happy to connect.
+Open to software engineering opportunities, backend-focused work, and technically meaningful projects.
 
 <br/>
 

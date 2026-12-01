@@ -125,7 +125,7 @@ Worked in a fintech engineering environment, contributing to backend functionali
 
 - Developed and maintained backend functionality using Java and Spring technologies.
 - Worked with Spring Boot services and Spring Batch processing workflows.
-- Contributed to a direct-deposit processing re-architecture involving Kafka.
+- Contributed to a transactions processing re-architecture involving Kafka.
 - Worked across APIs, messaging systems, and database-driven application flows.
 - Investigated backend issues through debugging, system analysis, and technical troubleshooting.
 - Contributed to reporting, notification, and other backend-related functionality.

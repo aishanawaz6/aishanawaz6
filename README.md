@@ -115,29 +115,26 @@ flowchart TD
 
 <sub>PRODUCTION ENGINEERING · FINANCIAL TECHNOLOGY</sub>
 
-### Software Engineer · i2c Inc.
+### i2c Inc. · Lahore
+**Payment-processing systems · Financial technology** · *Jul 2024 – Nov 2026*
 
-<sub>July 2024 – November 2026</sub>
+#### Software Engineer · *Jan 2026 – Nov 2026*
 
-Worked in a fintech engineering environment, contributing to backend functionality, processing systems, integrations, and technical investigation across existing services and workflows.
+- Developed key modules of a **modernized payment scheduler** with Java, Spring Boot and Spring Batch, replacing legacy processing components with chunk-based execution and persistent job tracking.
+- Implemented **Kafka-based transaction publishing and consumption** for asynchronous payment-processing workflows, testing batch/job workloads of approximately 10,000 transactions.
+- Developed **multi-format file ingestion and processing** workflows using Redis caching, distributed locking, idempotency, retry mechanisms and checkpointing.
+- Introduced **fault-tolerance and failure-recovery mechanisms** into legacy workflows to improve reliability and prevent duplicate transaction processing.
+- Performed end-to-end testing, including **returned-payment processing**; validated transaction workflows and downstream integrations, identified defects and coordinated their resolution.
+- Remediated **security vulnerabilities** involving Netty, Log4j and Spring Boot, and addressed static-analysis and code-quality issues.
 
-**Engineering contributions**
+#### Associate Engineer · *Jul 2024 – Dec 2025*
 
-- Developed and maintained backend functionality using Java and Spring technologies.
-- Worked with Spring Boot services and Spring Batch processing workflows.
-- Contributed to a transactions processing re-architecture involving Kafka.
-- Worked across APIs, messaging systems, and database-driven application flows.
-- Investigated backend issues through debugging, system analysis, and technical troubleshooting.
-- Contributed to reporting, notification, and other backend-related functionality.
+- Owned development, testing and production execution of a **partner report migration covering 100+ reports across 20+ clients**, including deployment verification, migration troubleshooting and production validation. *(Outstanding Performance Award, 2026)*
+- Enhanced REST APIs and implemented **data masking**, configurable batch-job dependencies and notification processing.
+- Diagnosed production issues across API, application-handler and database layers, including SQL exceptions, class-loading errors, configuration defects and missing business logic.
+- Used SQL queries, joins and indexing to investigate database issues and support query optimization.
 
-<details>
-<summary><b>Technical environment</b></summary>
-
-<br/>
-
-`Java` `Spring Boot` `Spring Batch` `Kafka` `Redis` `SQL` `REST APIs`
-
-</details>
+`Java 8/21` `Spring Boot` `Spring Batch` `Spring Kafka` `Kafka` `Redis` `Informix` `SQL` `REST APIs`
 
 ---
 

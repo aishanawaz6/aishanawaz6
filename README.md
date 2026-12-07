@@ -97,15 +97,15 @@ flowchart TD
 
 | Area | Technologies |
 |---|---|
-| Languages | Java, Python, C++, JavaScript, C, SQL |
-| Backend | Spring Boot, Spring Batch, Flask, Node.js, Express |
-| Messaging & Caching | Apache Kafka, Redis |
-| Databases | SQL, MySQL, SQL Server, MongoDB |
-| Machine Learning | TensorFlow, Keras, PyTorch, Scikit-learn |
-| Data & Analytics | Pandas, NumPy, SciPy, Matplotlib, Seaborn, Power BI, PySpark |
-| Web | React, Redux, HTML, CSS, REST APIs |
-| Tools | Git, GitHub, Postman, Docker, Termius, Linux, Selenium |
-| Other | JWT, OpenCV, Arduino |
+| Programming | Java 8/21, SQL, Python, JavaScript |
+| Backend | Spring Boot, Spring Batch, Spring Kafka, Spring JDBC, REST APIs, Flask, Node.js, Express |
+| Messaging & distributed systems | Apache Kafka, Redis, microservices, event-driven architecture, distributed locking, idempotency, fault tolerance, concurrency, multithreading |
+| Databases | Informix, SQL, database transactions, joins, indexing, query optimization; MongoDB, MySQL, SQL Server (academic projects) |
+| Tools & delivery | Maven, Git, Bitbucket, Docker Compose, Postman, CI/CD |
+| Testing & quality | JUnit, Mockito (basic), integration testing, SonarLint, PMD, code reviews, CVE remediation |
+| Machine learning & data | Pandas, NumPy, Scikit-learn, XGBoost, TensorFlow, Keras, PyTorch, Matplotlib, Seaborn, Power BI |
+| Web | React, HTML, CSS |
+| AI development tools | GitHub Copilot, Claude, ChatGPT: AI-assisted debugging, code analysis, refactoring and test generation |
 
 </details>
 

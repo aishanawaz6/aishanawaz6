@@ -129,7 +129,7 @@ flowchart TD
 
 #### Associate Engineer · *Jul 2024 – Dec 2025*
 
-- Played a major hands-on role in the **development, testing and successful production migration of 100+ partner reports across 20+ clients**, including deployment verification, migration troubleshooting and production validation. 
+- Played a major hands-on role in the **development, testing and successful production migration of several partner reports across multiple clients**, including deployment verification, migration troubleshooting and production validation. 
 - Enhanced REST APIs and implemented **data masking**, configurable batch-job dependencies and notification processing.
 - Diagnosed production issues across API, application-handler and database layers, including SQL exceptions, class-loading errors, configuration defects and missing business logic.
 - Used SQL queries, joins and indexing to investigate database issues and support query optimization and production troubleshooting.

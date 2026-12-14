@@ -120,19 +120,19 @@ flowchart TD
 
 #### Software Engineer · *Jan 2026 – Nov 2026*
 
-- Developed key modules of a **modernized payment scheduler** with Java, Spring Boot and Spring Batch, replacing legacy processing components with chunk-based execution and persistent job tracking.
-- Implemented **Kafka-based transaction publishing and consumption** for asynchronous payment-processing workflows, testing batch/job workloads of approximately 10,000 transactions.
-- Developed **multi-format file ingestion and processing** workflows using Redis caching, distributed locking, idempotency, retry mechanisms and checkpointing.
+- Developed key modules of a **modernized payment scheduler** using Java, Spring Boot and Spring Batch, including chunk-based execution and persistent job tracking.
+- Implemented **Kafka transaction publishing** for asynchronous payment-processing workflows; functionally tested message publishing and consumption
+- Developed **multi-format file ingestion and processing workflows** using Redis caching, distributed locking, idempotency, retry mechanisms and checkpointing.
 - Introduced **fault-tolerance and failure-recovery mechanisms** into legacy workflows to improve reliability and prevent duplicate transaction processing.
 - Performed end-to-end testing, including **returned-payment processing**; validated transaction workflows and downstream integrations, identified defects and coordinated their resolution.
 - Remediated **security vulnerabilities** involving Netty, Log4j and Spring Boot, and addressed static-analysis and code-quality issues.
 
 #### Associate Engineer · *Jul 2024 – Dec 2025*
 
-- Owned development, testing and production execution of a **partner report migration covering 100+ reports across 20+ clients**, including deployment verification, migration troubleshooting and production validation. *(Outstanding Performance Award, 2026)*
+- Played a major hands-on role in the **development, testing and successful production migration of 100+ partner reports across 20+ clients**, including deployment verification, migration troubleshooting and production validation. 
 - Enhanced REST APIs and implemented **data masking**, configurable batch-job dependencies and notification processing.
 - Diagnosed production issues across API, application-handler and database layers, including SQL exceptions, class-loading errors, configuration defects and missing business logic.
-- Used SQL queries, joins and indexing to investigate database issues and support query optimization.
+- Used SQL queries, joins and indexing to investigate database issues and support query optimization and production troubleshooting.
 
 `Java 8/21` `Spring Boot` `Spring Batch` `Spring Kafka` `Kafka` `Redis` `Informix` `SQL` `REST APIs`
 
